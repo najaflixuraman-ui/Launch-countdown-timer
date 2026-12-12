@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Red Hat Text', sans-serif;
+  background-color: #1e1f29;
+  background-image: 
+    radial-gradient(#ffffff33 1px, transparent 1px),
+    radial-gradient(#ffffff22 1px, transparent 1px);
+  background-size: 80px 80px;
+  background-position: 0 0, 40px 40px;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 22px;
+  letter-spacing: 7px;
+  margin-bottom: 70px;
+  color: #ffffff;
+}
+
+.countdown {
+  display: flex;
+  gap: 30px;
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  width: 140px;
+  height: 140px;
+  background-color: #343650;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 0 #191a24;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -6px;
+  width: 12px;
+  height: 12px;
+  background-color: #191a24;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  box-shadow: 140px 0 0 #191a24;
+}
+
+.number {
+  font-size: 76px;
+  color: #fb6087;
+  line-height: 1;
+}
+
+.label {
+  margin-top: 24px;
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: #8486a9;
+}
+
+.footer {
+  height: 180px;
+  background-color: #2f2439;
+  clip-path: polygon(
+    0% 35%, 22% 10%, 40% 45%, 63% 15%, 80% 45%, 100% 20%, 100% 100%, 0% 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 45px;
+}
+
+.socials {
+  display: flex;
+  gap: 30px;
+}
+
+.socials a {
+  color: #8486a9;
+  transition: color 0.3s;
+}
+
+.socials a:hover {
+  color: #fb6087;
+}
+
+@media (max-width: 650px) {
+  .title {
+    font-size: 18px;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+  }
+
+  .countdown {
+    gap: 14px;
+  }
+
+  .card {
+    width: 72px;
+    height: 72px;
+    box-shadow: 0 6px 0 #191a24;
+  }
+
+  .card::before {
+    width: 8px;
+    height: 8px;
+    left: -4px;
+    box-shadow: 72px 0 0 #191a24;
+  }
+
+  .number {
+    font-size: 36px;
+  }
+
+  .label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 14px;
+  }
+}
